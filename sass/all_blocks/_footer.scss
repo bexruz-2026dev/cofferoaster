@@ -1,0 +1,92 @@
+footer {
+  background-color: $footer_color;
+  margin-top: 700px;
+}
+.footer {
+  
+  padding: 47px 0px;
+  @include flex;
+  @include tablet {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 544px;
+    row-gap: 65px;
+    align-items: center;
+    white-space: nowrap;
+    display: block;
+  }
+  @include mobile {
+  }
+  &__left {
+    display: flex;
+    align-items: center;
+    column-gap: 103px;
+    @include tablet {
+      flex-direction: column;
+      row-gap: 32px;
+    }
+  }
+  &__menu {
+    display: flex;
+    align-content: center;
+    column-gap: 33px;
+    @include tablet {
+    }
+    @include mobile {
+      flex-direction: column;
+      align-items: center;
+      row-gap: 24px;
+    }
+  }
+  &__item {
+    color: $gray_color;
+    text-transform: uppercase;
+    transition: 0.3s;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 15px;
+    letter-spacing: 0.92px;
+    text-transform: uppercase;
+  }
+  &__item:hover {
+    color: $white_color;
+    cursor: pointer;
+  }
+  &__right {
+    display: flex;
+    column-gap: 24px;
+    align-items: center;
+    @include tablet {
+      display: flex;
+      justify-content: center;
+      position: relative;
+      top: 30px;
+    }
+  }
+  &__icons {
+    font-size: 25px;
+    color: $white_color;
+    transition: 0.3s;
+  }
+  &__icons:hover {
+    color: $icon_color;
+    cursor: pointer;
+  }
+}
+
+.facebook:hover {
+  color: #0866FF;
+}
+.twitter:hover{
+  color: #1D9BF0;
+}
+
+.instagram:hover{
+ color: transparent;
+background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+-webkit-background-clip: text;
+background-clip: text;
+
+}
